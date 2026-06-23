@@ -1,16 +1,39 @@
-## Hi there 👋
+# Michael Fulcher
 
-<!--
-**MFulcherCyber/MFulcherCyber** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+U.S. Navy Veteran | Aspiring SOC Analyst
 
-Here are some ideas to get you started:
+Security+ | Network+ | CySA+
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About Me
+
+I am an aspiring cybersecurity professional with hands-on experience building and maintaining home lab environments focused on security monitoring, log analysis, and incident response.
+
+My current focus areas include:
+
+- Splunk
+- Security Onion
+- Wireshark
+- Network Analysis
+- Windows Security Logs
+- Linux Administration
+- PowerShell
+
+## Current Projects
+
+- SOC Home Lab
+- Splunk Investigations
+- Security Onion Deployment
+- Incident Response Reports
+- Wireshark Traffic Analysis
+
+## Certifications
+
+- CompTIA Security+
+- CompTIA Network+
+- CompTIA CySA+
+
+## Connect With Me
+
+LinkedIn: www.linkedin.com/in/michael-fulcher-43292488
+
+Email: michaeldfii86@gmail.com
