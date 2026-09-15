@@ -36,4 +36,4 @@ My current focus areas include:
 
 LinkedIn: www.linkedin.com/in/michael-fulcher-43292488
 
-Email: michaeldfii86@gmail.com
+Email: mfulcher89@gmail.com
